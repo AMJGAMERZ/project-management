@@ -1,0 +1,27 @@
+project-management/
+│
+├── backend/
+│   ├── models/
+│   │   ├── User.js
+│   │   ├── Project.js
+│   │   └── Task.js
+│   │
+│   ├── routes/
+│   │   ├── auth.js
+│   │   ├── projects.js
+│   │   └── tasks.js
+│   │
+│   ├── server.js
+│   └── package.json
+│
+├── frontend/
+│   ├── src/
+│   │   ├── pages/
+│   │   │   ├── Login.js
+│   │   │   ├── Register.js
+│   │   │   ├── Dashboard.js
+│   │   │   └── ProjectDetails.js
+│   │   ├── App.js
+│   │   └── index.js
+│
+└── README.md
